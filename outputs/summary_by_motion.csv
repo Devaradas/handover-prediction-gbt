@@ -1,0 +1,8 @@
+dataset,motion,traces,rows,raw_HOs,valid_events,pingpong,genuine,inter_RAT
+5G,Driving,60,103545,2209,2208,278,1930,700
+5G,Static,23,85166,59,59,6,53,23
+LTE,bus,16,10783,211,208,37,171,4
+LTE,car,53,75874,1365,1354,241,1113,33
+LTE,pedestrian,31,33629,557,556,117,439,1
+LTE,static,15,15261,2,2,1,1,0
+LTE,train,20,38976,1350,1306,92,1214,195

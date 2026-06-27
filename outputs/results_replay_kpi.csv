@@ -1,0 +1,9 @@
+dataset,kpi,recorded,counterfactual,note
+5G,Handovers fired (HOP count),2268,2197,-71 ping-pongs suppressed
+5G,HOPP (ping-pong share),12.5%,9.7%,213/284 ping-pongs still fire (slip through)
+5G,Q_out rows (RLF proxy),87,76,-11 rows in advanced/suppressed windows
+5G,Mean DL near ping-pong (kbps),8453,9077,25% of PP dips recovered toward stable 10949
+LTE,Handovers fired (HOP count),3485,3362,-123 ping-pongs suppressed
+LTE,HOPP (ping-pong share),14.2%,11.1%,365/488 ping-pongs still fire (slip through)
+LTE,Q_out rows (RLF proxy),3307,3021,-286 rows in advanced/suppressed windows
+LTE,Mean DL near ping-pong (kbps),9979,10303,25% of PP dips recovered toward stable 11266
